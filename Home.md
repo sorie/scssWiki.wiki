@@ -1,0 +1,41 @@
+## scss 사용하는 이유
+
+## css 방법론 중 BEM이 scss에서 사용하기 좋은 이유
+
+## BEM이란?
+
+## BEM사용방법
+
+### CSS문법
+`.namespace-ComponentName_ModifierName-variant-label`
+
+
+**Example**
+
+`.namespace-ComponentName {`
+  `width: 100%;`
+`}`
+
+`.namespace-ComponentName_ModifierName {`
+  `color: hotpink;`
+`}`
+
+`.namespace-ComponentName_ModifierName-variant-label {`
+  `color: pink;`
+`}`
+
+### SCSS문법
+```.namespace { ```
+        ```&-ComponentName{```
+            ```width: 100%;```
+            ```&_ModifierName {```
+                ```color: hotpink;```
+                ```&-variant-label {```
+                        ```color: pink;```
+                ```}```
+            ```}```
+        ```}```
+```}```
+
+## CSS 방법론
+
