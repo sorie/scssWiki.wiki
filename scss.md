@@ -41,3 +41,5 @@
 
 
 
+참고문서
+**Writing modular CSS (BEM/OOCSS)** : https://benfrain.com/writing-modular-css-bemoocss-selectors-sass-3-3/#h-H2_0
