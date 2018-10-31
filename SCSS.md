@@ -45,3 +45,6 @@
 
 **Writing modular CSS (BEM/OOCSS)** 
 https://benfrain.com/writing-modular-css-bemoocss-selectors-sass-3-3/#h-H2_0
+**상황에 따라 다르게 적용하는 CSS 방법론**
+https://gratiaa.github.io/young-blog/2016/12/07/when-to-use-which-CSS-methodology/
+
