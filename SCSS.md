@@ -25,21 +25,23 @@
 `}`
 
 ### SCSS문법
-```.namespace { ```
-        ```&-ComponentName{```
-            ```width: 100%;```
-            ```&_ModifierName {```
-                ```color: hotpink;```
-                ```&-variant-label {```
-                        ```color: pink;```
-                ```}```
-            ```}```
-        ```}```
-```}```
+`.namespace { `
+        `&-ComponentName{`
+            `width: 100%;`
+            `&_ModifierName {`
+                `color: hotpink;`
+                `&-variant-label {`
+                        `color: pink;`
+                `}`
+            `}`
+        `}`
+`}`
 
 ## CSS 방법론
 
 
 
 참고문서
-**Writing modular CSS (BEM/OOCSS)** : https://benfrain.com/writing-modular-css-bemoocss-selectors-sass-3-3/#h-H2_0
+
+**Writing modular CSS (BEM/OOCSS)** 
+https://benfrain.com/writing-modular-css-bemoocss-selectors-sass-3-3/#h-H2_0
