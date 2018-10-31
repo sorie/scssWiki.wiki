@@ -1,6 +1,6 @@
-## scss 사용하는 이유
+## SCSS사용하는 이유
 
-## css 방법론 중 BEM이 scss에서 사용하기 좋은 이유
+## CSS방법론 중 BEM이 scss에서 사용하기 좋은 이유
 
 ## BEM이란?
 
