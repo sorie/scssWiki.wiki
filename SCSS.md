@@ -25,17 +25,17 @@
 `}`
 
 ### SCSS문법
-`.namespace { `
-        `&-ComponentName{`
-            `width: 100%;`
-            `&_ModifierName {`
-                `color: hotpink;`
-                `&-variant-label {`
-                        `color: pink;`
-                `}`
-            `}`
-        `}`
-`}`
+`.namespace { 
+        &-ComponentName{
+            width: 100%;
+            &_ModifierName {
+                color: hotpink;
+                &-variant-label {
+                        color: pink;
+                }
+            }
+        }
+}`
 
 ## CSS 방법론
 
